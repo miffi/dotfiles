@@ -1,0 +1,33 @@
+{
+  "plugins": {
+    "blink.cmp": {
+      "rev": "3d3631f641e6e9b60066f269f435d23c524ceeb0",
+      "src": "https://github.com/saghen/blink.cmp"
+    },
+    "blink.lib": {
+      "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
+      "src": "https://github.com/saghen/blink.lib"
+    },
+    "catppuccin": {
+      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "src": "https://github.com/catppuccin/nvim"
+    },
+    "lean.nvim": {
+      "rev": "6c0eef7a64a5ddff4889a8be19e4f6079c8cb55f",
+      "src": "https://github.com/Julian/lean.nvim"
+    },
+    "nvim-lspconfig": {
+      "rev": "7d22e678970d95d8d18494ec389c52b07111c53a",
+      "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "parinfer-rust": {
+      "rev": "0d334950099cd30a8e1ca520026f8da9ea1382fa",
+      "src": "https://github.com/eraserhd/parinfer-rust"
+    },
+    "typst-preview.nvim": {
+      "rev": "1c2e19486397be1c580b560fc50ee36abe329c46",
+      "src": "https://github.com/chomosuke/typst-preview.nvim",
+      "version": "1.0.0 - 2.0.0"
+    }
+  }
+}

@@ -50,7 +50,7 @@ vim.o.background = 'dark'
 vim.cmd.colorscheme "catppuccin-mocha"
 vim.api.nvim_create_autocmd({'TextYankPost'}, {
   callback = function(ev)
-    vim.hl.on_yank { higroup='Visual', timeout=300 }
+    vim.hl.hl_op { higroup='Visual', timeout=300 }
   end,
 })
 vim.o.cursorline = true
@@ -111,3 +111,5 @@ require('typst-preview').setup {
     websocat = "websocat",
   },
 }
+
+vim.cmd('silent detach!')
